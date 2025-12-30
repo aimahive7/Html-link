@@ -1,0 +1,8 @@
+<a href="https://quickref.me">QuickRef</a>
+<a href="mailto:jack@abc.com">Email</a>
+<a href="tel:+12345678">Call</a>
+<a href="sms:+12345678&body=ha%20ha">Msg</a>
+href	The URL that the hyperlink points to
+rel	Relationship of the linked URL
+target	Link target location:
+_self, _blank, _top, _parent
